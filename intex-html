@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Primera Web con Git</title>
+</head>
+<body>
+    <h1>¡Hola Mundo! Esta es la versión 1.0.</h1>
+    <p>Aprendiendo el flujo de trabajo de Git y GitHub.</p>
+</body>
+</html> 
